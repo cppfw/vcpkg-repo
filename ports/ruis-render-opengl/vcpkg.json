@@ -1,6 +1,6 @@
 {
   "name": "ruis-render-opengl",
-  "version": "0.3.9",
+  "version": "0.3.10",
   "description": "ruis OpenGL renderer",
   "homepage": "https://github.com/cppfw/ruis-render-opengl",
   "license": "MIT",
