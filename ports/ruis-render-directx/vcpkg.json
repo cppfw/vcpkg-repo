@@ -1,0 +1,22 @@
+{
+  "name": "ruis-render-directx",
+  "version": "1.0.2",
+  "description": "ruis DirectX 12 renderer",
+  "homepage": "https://github.com/cppfw/ruis-render-directx",
+  "license": "MIT",
+  "dependencies": [
+    "myci",
+    "r4",
+    "rasterimage",
+    "ruis",
+    "utki",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
