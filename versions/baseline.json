@@ -60,6 +60,10 @@
       "baseline": "0.6.32",
       "port-version": 0
     },
+    "ruis-render-directx": {
+      "baseline": "1.0.2",
+      "port-version": 0
+    },
     "ruis-render-null": {
       "baseline": "0.2.5",
       "port-version": 0
