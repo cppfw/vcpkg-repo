@@ -1,6 +1,6 @@
 {
   "name": "ruis-render-directx",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "ruis DirectX 12 renderer",
   "homepage": "https://github.com/cppfw/ruis-render-directx",
   "license": "MIT",
