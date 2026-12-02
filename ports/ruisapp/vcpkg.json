@@ -1,6 +1,6 @@
 {
   "name": "ruisapp",
-  "version": "0.2.150",
+  "version": "0.2.151",
   "description": "ruis platform abstraction layer",
   "homepage": "https://github.com/cppfw/ruisapp",
   "license": "MIT",
@@ -8,6 +8,10 @@
     "myci",
     "nitki",
     "ruis",
+    {
+      "name": "ruis-render-directx",
+      "platform": "windows"
+    },
     {
       "name": "ruis-render-opengl",
       "platform": "!ios"
