@@ -1,0 +1,22 @@
+{
+  "name": "ruis-render-metal",
+  "version": "1.0.2",
+  "description": "ruis Metal renderer",
+  "homepage": "https://github.com/cppfw/ruis-render-metal",
+  "license": "MIT",
+  "dependencies": [
+    "myci",
+    "r4",
+    "rasterimage",
+    "ruis",
+    "utki",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
