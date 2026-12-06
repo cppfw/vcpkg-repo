@@ -1,6 +1,6 @@
 {
   "name": "ruis-render-metal",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "ruis Metal renderer",
   "homepage": "https://github.com/cppfw/ruis-render-metal",
   "license": "MIT",
