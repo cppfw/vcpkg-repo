@@ -81,7 +81,7 @@
       "port-version": 0
     },
     "ruis-render-vulkan": {
-      "baseline": "0.0.4",
+      "baseline": "0.0.5",
       "port-version": 0
     },
     "ruisapp": {
