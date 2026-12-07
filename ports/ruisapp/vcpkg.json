@@ -1,16 +1,21 @@
 {
   "name": "ruisapp",
-  "version": "0.2.151",
+  "version": "0.2.152",
   "description": "ruis platform abstraction layer",
   "homepage": "https://github.com/cppfw/ruisapp",
   "license": "MIT",
   "dependencies": [
+    "clargs",
     "myci",
     "nitki",
     "ruis",
     {
       "name": "ruis-render-directx",
       "platform": "windows"
+    },
+    {
+      "name": "ruis-render-metal",
+      "platform": "osx | ios"
     },
     {
       "name": "ruis-render-opengl",
