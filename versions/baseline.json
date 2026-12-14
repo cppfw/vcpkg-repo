@@ -73,7 +73,7 @@
       "port-version": 0
     },
     "ruis-render-opengl": {
-      "baseline": "0.3.11",
+      "baseline": "0.3.12",
       "port-version": 0
     },
     "ruis-render-opengles": {
